@@ -1,0 +1,4 @@
+#ignore node_modules since it will be recreated
+#when you write npm install
+
+node_modules
